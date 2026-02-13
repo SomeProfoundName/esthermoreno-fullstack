@@ -1,0 +1,17 @@
+---
+import "../styles/global.css";
+import AboutComponent from "../sections/AboutArea.astro";
+import CartDrawerContainer from "../layouts/CartDrawerContainer.astro";
+import LayoutTwo from "../layouts/LayoutTwo.astro";
+import Header from "../components/Header.astro";
+import FAQArea from "../sections/FAQArea.astro";
+
+
+---
+
+<LayoutTwo>
+    <Header title="FAQ"/>
+    <CartDrawerContainer>
+        <FAQArea />
+    </CartDrawerContainer>
+</LayoutTwo>

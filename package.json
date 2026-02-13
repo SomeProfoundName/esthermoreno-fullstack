@@ -1,0 +1,8 @@
+{
+	"devDependencies": {
+		"concurrently": "^9.2.1"
+	},
+	"scripts": {
+		"dev": "concurrently \"pnpm -C esthermoreno-payload dev\" \"pnpm -C esthermoreno-astro dev\""
+	}
+}

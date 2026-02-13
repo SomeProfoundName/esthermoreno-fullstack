@@ -1,0 +1,16 @@
+---
+import "../styles/global.css";
+import Layout from "../layouts/Layout.astro";
+import CartDrawerContainer from "../layouts/CartDrawerContainer.astro";
+import WelcomeArea from "../sections/WelcomeArea.astro";
+import StoreArea from "../sections/StoreArea.astro";
+---
+
+<Layout>
+    <CartDrawerContainer>
+        <section class="w-full h-[calc(100vh-4rem)]">
+            <WelcomeArea />
+        </section>
+        <StoreArea />
+    </CartDrawerContainer>
+</Layout>

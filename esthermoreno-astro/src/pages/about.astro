@@ -1,0 +1,16 @@
+---
+import "../styles/global.css";
+import AboutComponent from "../sections/AboutArea.astro";
+import CartDrawerContainer from "../layouts/CartDrawerContainer.astro";
+import LayoutTwo from "../layouts/LayoutTwo.astro";
+import Header from "../components/Header.astro";
+
+
+---
+
+<LayoutTwo>
+    <Header title="About Samboni"/>
+    <CartDrawerContainer>
+        <AboutComponent />
+    </CartDrawerContainer>
+</LayoutTwo>
